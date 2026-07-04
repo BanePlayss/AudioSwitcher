@@ -1,0 +1,10 @@
+# build output
+/dist/
+
+# backups / temporários de compilação
+*.exe.bak
+*.pdb
+
+# artefatos de teste/ferramenta (recompiláveis a partir do .cs)
+AudioSwitcher.Test.exe
+installer/GenIcon.exe
